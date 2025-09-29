@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Map </title>
+    <link rel="stylesheet" href="cofeee_css.css">
+</head>
+<body>
+
+    <header>
+        
+            <img src="picturs/logo.jpg"  height="50px" width="80px"  alt="logo">
+            <span>
+                <h1 class="t1" style="font-style: italic; color: darksalmon;">Coffee Shop Finder</h1>
+            <h2 class="t2">Find the Best Coffee Near You!</h2>
+                
+            </span>
+            <div class="hed">
+            <a href="Home.html">Home</a>
+                <a href="about.html">about</a>
+                <a href="contact.html">Google Map</a>
+            </div>
+
+    </header>
+
+
+   <main>
+    <h2>Enter a location to find nearby coffee shops:</h2>
+    <input type="text" id="locationInput" placeholder="e.g. Delhi, Mumbai">
+    <button onclick="findCoffeeShops()">Search</button>
+
+    <div id="results"></div>
+  </main>
+
+  <footer>
+    <h1>Thank you for visiting</h1>
+  </footer>
+
+  <!-- Link external JavaScript -->
+  <script src="Coffee.js"></script>
+
+    
+</body>
+</html>
